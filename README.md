@@ -1,61 +1,52 @@
-# RustTrader — Trading Dashboard (Rust + WebAssembly)
+# 📈 RustTrader — Real-Time Trading Indicators in Rust + WebAssembly
 
-Mini progetto portfolio in **Rust** con compilazione **WebAssembly** e **dashboard trading** moderna (dark).
-Usa dati reali da **Binance public API** (klines) e calcola **EMA / RSI / MACD** in Rust.
+![Rust](https://img.shields.io/badge/Rust-1.83-orange?logo=rust)
+![WASM](https://img.shields.io/badge/WebAssembly-%E2%9A%A1-blueviolet?logo=webassembly)
+![AWS Amplify](https://img.shields.io/badge/Deploy-AWS%20Amplify-yellow?logo=amazonaws)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
-## Stack
-- Rust + wasm-bindgen
-- Chart.js + Tailwind (CDN)
-- Dati: Binance public REST (no key)
+> **RustTrader** is a minimalist trading dashboard that calculates **EMA**, **RSI**, and **MACD** indicators directly in your browser —  
+> powered by **Rust** compiled to **WebAssembly** for near-native performance.
 
-## Struttura
-```
-rusttrader/
-├── Cargo.toml
-├── src/
-│   └── lib.rs
-└── www/
-    ├── index.html
-    ├── style.css
-    ├── app.js
-    └── assets/
-        └── logo.svg
-```
+---
 
-## Build
-1. Installa toolchain:
-   ```bash
-   rustup target add wasm32-unknown-unknown
-   cargo install wasm-pack
-   ```
-2. Build il modulo WASM:
-   ```bash
-   wasm-pack build --target web
-   ```
-   Questo crea la cartella `pkg/` a livello root del progetto.
-3. **Copia** il pacchetto nella cartella web (necessario perché l'`index.html` importa da `./pkg/`):
-   ```bash
-   rm -rf www/pkg && cp -r pkg www/pkg
-   ```
-4. Servi localmente:
-   ```bash
-   cd www
-   python3 -m http.server 8080
-   # apri http://localhost:8080
-   ```
+## 🦀 Overview
 
-## Deploy su AWS Amplify (manuale)
-- Collega il repo GitHub.
-- Nei comandi di build, esegui:
-  ```bash
-  wasm-pack build --target web
-  rm -rf www/pkg && cp -r pkg www/pkg
-  ```
-- Imposta **Directory di output** su `www` (poiché contiene `index.html` e la subcartella `pkg`).
+RustTrader is a real-time trading simulator and analytics dashboard built as a **client-side WebAssembly app**.  
+It fetches real Binance market data and computes common trading indicators using pure Rust logic.
 
-## Note Binance API
-- Endpoint usato: `/api/v3/klines?symbol=BTCUSDT&interval=1h&limit=500`
-- CORS: l'endpoint pubblico di Binance supporta richieste browser; se ci fossero limiti temporanei, prova un altro interval/symbol.
+![Screenshot](www/assets/rusttrader_preview.png)
 
-## Licenza
-MIT
+---
+
+## 🚀 Features
+
+- 📊 **Real market data** from Binance public API  
+- ⚙️ **Indicators:** EMA, RSI, MACD (computed in Rust)  
+- 🧠 **Compiled to WebAssembly** via `wasm-bindgen`  
+- 🕶️ **Dark-mode dashboard UI** (Tailwind + Chart.js)  
+- ☁️ **Deployable on AWS Amplify** or any static host  
+
+---
+
+## 🧩 Tech Stack
+
+| Layer | Technology |
+|-------|-------------|
+| Core  | Rust 1.83 + wasm-bindgen |
+| Data  | Binance REST API |
+| UI    | HTML + TailwindCSS + Chart.js |
+| Deploy | AWS Amplify (Static Hosting) |
+
+---
+
+## 🛠️ Build Instructions
+
+### 1️⃣ Prerequisites
+- Rust (install via [rustup](https://rustup.rs))
+- `wasm-pack`
+- Python (for local dev server)
+
+```bash
+rustup target add wasm32-unknown-unknown
+cargo install wasm-pack
