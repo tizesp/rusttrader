@@ -1,0 +1,14 @@
+/Users/Tiziano/Projects/rusttrader/target/wasm32-unknown-unknown/release/deps/serde-1e0a4618c833b05b.d: /Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/Tiziano/Projects/rusttrader/target/wasm32-unknown-unknown/release/build/serde-e87c9c84cdf87b5d/out/private.rs
+
+/Users/Tiziano/Projects/rusttrader/target/wasm32-unknown-unknown/release/deps/libserde-1e0a4618c833b05b.rlib: /Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/Tiziano/Projects/rusttrader/target/wasm32-unknown-unknown/release/build/serde-e87c9c84cdf87b5d/out/private.rs
+
+/Users/Tiziano/Projects/rusttrader/target/wasm32-unknown-unknown/release/deps/libserde-1e0a4618c833b05b.rmeta: /Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/Tiziano/Projects/rusttrader/target/wasm32-unknown-unknown/release/build/serde-e87c9c84cdf87b5d/out/private.rs
+
+/Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/Tiziano/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/Tiziano/Projects/rusttrader/target/wasm32-unknown-unknown/release/build/serde-e87c9c84cdf87b5d/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/Tiziano/Projects/rusttrader/target/wasm32-unknown-unknown/release/build/serde-e87c9c84cdf87b5d/out

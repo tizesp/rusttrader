@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RustTrader — Trading Dashboard (Rust + WASM)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-gray-950 text-gray-100 min-h-screen">
+  <header class="flex items-center justify-between p-4 border-b border-gray-800">
+    <div class="flex items-center gap-3">
+      <img src="assets/logo.svg" alt="logo" class="h-8 w-8">
+      <h1 class="text-xl font-semibold">RustTrader</h1>
+    </div>
+    <a href="https://github.com/" target="_blank" class="text-sm underline opacity-80 hover:opacity-100">View on GitHub</a>
+  </header>
+
+  <main class="grid grid-cols-1 md:grid-cols-[280px_1fr] gap-4 p-4">
+    <!-- Sidebar -->
+    <aside class="bg-gray-900/60 rounded-2xl p-4 border border-gray-800">
+      <h2 class="text-lg font-medium mb-3">Controlli</h2>
+
+      <div class="space-y-3">
+        <div>
+          <label class="block text-sm mb-1">Symbol</label>
+          <select id="symbol" class="w-full bg-gray-800 rounded-lg p-2">
+            <option>BTCUSDT</option>
+            <option>ETHUSDT</option>
+            <option>BNBUSDT</option>
+            <option>SOLUSDT</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-sm mb-1">Interval</label>
+          <select id="interval" class="w-full bg-gray-800 rounded-lg p-2">
+            <option value="1h">1h</option>
+            <option value="4h">4h</option>
+            <option value="1d">1d</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2">
+          <div>
+            <label class="block text-xs mb-1">EMA</label>
+            <input id="emaPeriod" type="number" class="w-full bg-gray-800 rounded-lg p-2" value="20" min="1">
+          </div>
+          <div>
+            <label class="block text-xs mb-1">RSI</label>
+            <input id="rsiPeriod" type="number" class="w-full bg-gray-800 rounded-lg p-2" value="14" min="1">
+          </div>
+          <div>
+            <label class="block text-xs mb-1">MACD</label>
+            <input id="macdFast" type="number" class="w-full bg-gray-800 rounded-lg p-2" value="12" min="1" title="Fast EMA">
+          </div>
+          <div>
+            <label class="block text-xs mb-1">MACD Slow</label>
+            <input id="macdSlow" type="number" class="w-full bg-gray-800 rounded-lg p-2" value="26" min="1">
+          </div>
+          <div>
+            <label class="block text-xs mb-1">Signal</label>
+            <input id="macdSignal" type="number" class="w-full bg-gray-800 rounded-lg p-2" value="9" min="1">
+          </div>
+        </div>
+
+        <button id="refreshBtn" class="w-full mt-2 bg-blue-500 hover:bg-blue-600 transition rounded-lg p-2 font-medium">Aggiorna</button>
+      </div>
+
+      <div class="mt-6 text-xs text-gray-400">
+        Fonte dati: Binance public API (klines). Aggiorna ogni richiesta.
+      </div>
+    </aside>
+
+    <!-- Charts -->
+    <section class="space-y-4">
+      <div class="bg-gray-900/60 rounded-2xl p-4 border border-gray-800">
+        <h3 class="text-sm mb-2 opacity-80">Prezzo + EMA</h3>
+        <canvas id="priceChart" height="140"></canvas>
+      </div>
+      <div class="bg-gray-900/60 rounded-2xl p-4 border border-gray-800">
+        <h3 class="text-sm mb-2 opacity-80">RSI</h3>
+        <canvas id="rsiChart" height="100"></canvas>
+      </div>
+      <div class="bg-gray-900/60 rounded-2xl p-4 border border-gray-800">
+        <h3 class="text-sm mb-2 opacity-80">MACD</h3>
+        <canvas id="macdChart" height="100"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <footer class="p-4 text-center text-xs text-gray-500 border-t border-gray-800">
+    Built with Rust + WebAssembly · Chart.js · Tailwind · Data by Binance
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
